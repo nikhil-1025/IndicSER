@@ -1,4 +1,9 @@
 # Backend API & Frontend Web UI
+--extra-index-url http://download.pytorch.org/whl/cpu
+torch
+torchaudio
+shutil
+tempfile
 fastapi
 uvicorn
 python-multipart
