@@ -1,6 +1,6 @@
 # Deep Learning & Audio Processing
-torch>=2.1.0
-torchaudio>=2.1.0
+torch<2.6.0
+torchaudio<2.6.0
 librosa>=0.10.1
 soundfile>=0.12.1
 
